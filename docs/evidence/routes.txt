@@ -1,0 +1,74 @@
+
+CodeIgniter v4.7.5 Command Line Tool - Server Time: 2026-10-20 00:18:09 UTC+07:00
+
++--------+-------------------------------+------+-----------------------------------------------------+--------------------+---------------+
+| Method | Route                         | Name | Handler                                             | Before Filters     | After Filters |
++--------+-------------------------------+------+-----------------------------------------------------+--------------------+---------------+
+| GET    | page/login                    | »    | \App\Controllers\Pages::login                       | csrf               |               |
+| GET    | page/daftar                   | »    | \App\Controllers\Pages::daftar                      | csrf               |               |
+| GET    | page/katalog                  | »    | \App\Controllers\Pages::katalog                     | csrf               |               |
+| GET    | page/detail                   | »    | \App\Controllers\Pages::detail                      | csrf               |               |
+| GET    | page/komunitas                | »    | \App\Controllers\Pages::komunitas                   | csrf               |               |
+| GET    | page/dashboard                | »    | \App\Controllers\Pages::dashboard                   | csrf access:admin  | access:admin  |
+| GET    | page/buku                     | »    | \App\Controllers\Pages::buku                        | csrf access:admin  | access:admin  |
+| GET    | page/kategori                 | »    | \App\Controllers\Pages::kategori                    | csrf access:admin  | access:admin  |
+| GET    | page/eksemplar                | »    | \App\Controllers\Pages::eksemplar                   | csrf access:admin  | access:admin  |
+| GET    | page/anggota                  | »    | \App\Controllers\Pages::anggota                     | csrf access:admin  | access:admin  |
+| GET    | page/digital                  | »    | \App\Controllers\Pages::digital                     | csrf access:admin  | access:admin  |
+| GET    | page/moderasi                 | »    | \App\Controllers\Pages::moderasi                    | csrf access:admin  | access:admin  |
+| GET    | page/peminjaman               | »    | \App\Controllers\Pages::peminjaman                  | csrf access:login  | access:login  |
+| GET    | page/profil                   | »    | \App\Controllers\Pages::profil                      | csrf access:login  | access:login  |
+| GET    | page/baca                     | »    | \App\Controllers\Pages::baca                        | csrf access:member | access:member |
+| GET    | page/rak                      | »    | \App\Controllers\Pages::rak                         | csrf access:login  | access:login  |
+| GET    | /                             | »    | \App\Controllers\Pages::katalog                     | csrf               |               |
+| GET    | login.php                     | »    | \App\Controllers\Pages::login                       | csrf               |               |
+| GET    | logout.php                    | »    | (Closure)                                           | csrf               |               |
+| GET    | file_pdf.php                  | »    | \App\Controllers\Reader::pdf                        | csrf access:member | access:member |
+| GET    | reader_api.php                | »    | \App\Controllers\Reader::state                      | csrf access:member | access:member |
+| GET    | admin/dashboard.php           | »    | (Closure)                                           | csrf access:admin  | access:admin  |
+| GET    | admin/buku.php                | »    | (Closure)                                           | csrf access:admin  | access:admin  |
+| GET    | admin/kategori.php            | »    | (Closure)                                           | csrf access:admin  | access:admin  |
+| GET    | admin/eksemplar.php           | »    | (Closure)                                           | csrf access:admin  | access:admin  |
+| GET    | admin/anggota.php             | »    | (Closure)                                           | csrf access:admin  | access:admin  |
+| GET    | admin/peminjaman.php          | »    | (Closure)                                           | csrf access:admin  | access:admin  |
+| GET    | admin/pengembalian.php        | »    | (Closure)                                           | csrf access:admin  | access:admin  |
+| GET    | anggota/katalog.php           | »    | (Closure)                                           | csrf access:login  | access:login  |
+| GET    | anggota/peminjaman.php        | »    | (Closure)                                           | csrf access:login  | access:login  |
+| GET    | anggota/profil.php            | »    | (Closure)                                           | csrf access:login  | access:login  |
+| HEAD   | file_pdf.php                  | »    | \App\Controllers\Reader::pdf                        | csrf access:member | access:member |
+| POST   | actions/register              | »    | \App\Controllers\Actions::run/register              | csrf               |               |
+| POST   | actions/login                 | »    | \App\Controllers\Actions::run/login                 | csrf               |               |
+| POST   | actions/logout                | »    | \App\Controllers\Actions::run/logout                | csrf access:login  | access:login  |
+| POST   | actions/password              | »    | \App\Controllers\Actions::run/password              | csrf access:login  | access:login  |
+| POST   | actions/kategori_save         | »    | \App\Controllers\Actions::run/kategori_save         | csrf access:admin  | access:admin  |
+| POST   | actions/buku_save             | »    | \App\Controllers\Actions::run/buku_save             | csrf access:admin  | access:admin  |
+| POST   | actions/eksemplar_save        | »    | \App\Controllers\Actions::run/eksemplar_save        | csrf access:admin  | access:admin  |
+| POST   | actions/anggota_save          | »    | \App\Controllers\Actions::run/anggota_save          | csrf access:admin  | access:admin  |
+| POST   | actions/delete                | »    | \App\Controllers\Actions::run/delete                | csrf access:admin  | access:admin  |
+| POST   | actions/ajukan_pinjam         | »    | \App\Controllers\Actions::run/ajukan_pinjam         | csrf access:login  | access:login  |
+| POST   | actions/batalkan_permintaan   | »    | \App\Controllers\Actions::run/batalkan_permintaan   | csrf access:login  | access:login  |
+| POST   | actions/proses_permintaan     | »    | \App\Controllers\Actions::run/proses_permintaan     | csrf access:admin  | access:admin  |
+| POST   | actions/pinjam                | »    | \App\Controllers\Actions::run/pinjam                | csrf access:admin  | access:admin  |
+| POST   | actions/kembali               | »    | \App\Controllers\Actions::run/kembali               | csrf access:admin  | access:admin  |
+| POST   | actions/upload_pdf            | »    | \App\Controllers\Actions::run/upload_pdf            | csrf access:admin  | access:admin  |
+| POST   | actions/simpan_progres        | »    | \App\Controllers\Actions::run/simpan_progres        | csrf access:login  | access:login  |
+| POST   | actions/social_join           | »    | \App\Controllers\Actions::run/social_join           | csrf access:login  | access:login  |
+| POST   | actions/social_leave          | »    | \App\Controllers\Actions::run/social_leave          | csrf access:login  | access:login  |
+| POST   | actions/social_thread_new     | »    | \App\Controllers\Actions::run/social_thread_new     | csrf access:login  | access:login  |
+| POST   | actions/social_reply_new      | »    | \App\Controllers\Actions::run/social_reply_new      | csrf access:login  | access:login  |
+| POST   | actions/social_thread_edit    | »    | \App\Controllers\Actions::run/social_thread_edit    | csrf access:login  | access:login  |
+| POST   | actions/social_reply_edit     | »    | \App\Controllers\Actions::run/social_reply_edit     | csrf access:login  | access:login  |
+| POST   | actions/social_thread_delete  | »    | \App\Controllers\Actions::run/social_thread_delete  | csrf access:login  | access:login  |
+| POST   | actions/social_reply_delete   | »    | \App\Controllers\Actions::run/social_reply_delete   | csrf access:login  | access:login  |
+| POST   | actions/social_review_save    | »    | \App\Controllers\Actions::run/social_review_save    | csrf access:login  | access:login  |
+| POST   | actions/social_review_delete  | »    | \App\Controllers\Actions::run/social_review_delete  | csrf access:login  | access:login  |
+| POST   | actions/social_report         | »    | \App\Controllers\Actions::run/social_report         | csrf access:login  | access:login  |
+| POST   | actions/social_moderate       | »    | \App\Controllers\Actions::run/social_moderate       | csrf access:admin  | access:admin  |
+| POST   | actions/social_report_resolve | »    | \App\Controllers\Actions::run/social_report_resolve | csrf access:admin  | access:admin  |
+| POST   | /                             | »    | \App\Controllers\Actions::run/unknown               | csrf access:login  | access:login  |
+| POST   | logout.php                    | »    | \App\Controllers\Actions::run/logout                | csrf access:login  | access:login  |
+| POST   | reader_api.php                | »    | \App\Controllers\Reader::state                      | csrf access:member | access:member |
++--------+-------------------------------+------+-----------------------------------------------------+--------------------+---------------+
+
+Required Before Filters: responseSecurity
+ Required After Filters: responseSecurity

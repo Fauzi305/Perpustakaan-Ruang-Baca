@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "name": "Native database cloned and migrated in a path containing spaces",
+      "status": "PASSED"
+    },
+    {
+      "name": "Existing destination database not overwritten",
+      "status": "PASSED"
+    },
+    {
+      "name": "Missing bookmark table created by migration",
+      "status": "PASSED"
+    },
+    {
+      "name": "Source schema not modified by migration",
+      "status": "PASSED"
+    },
+    {
+      "name": "Busy port handled automatically",
+      "status": "PASSED"
+    }
+  ],
+  "execution": {
+    "code": 0,
+    "out": "RUANG BACA\r\nNyalakan MySQL di XAMPP sebelum membuka aplikasi.\r\nMenyalin database lama. Data asli tidak diubah...\r\nPenyalinan data, PDF, dan konfigurasi selesai.\r\nSETUP_OK {\"url\":\"http:\\/\\/localhost:8080\\/\",\"port\":8080,\"database\":\"perpustakaan_ci4_auto_20261019_195712_b752\"}\r\n",
+    "err": ""
+  },
+  "portCollisionRetest": {
+    "code": 0,
+    "out": "RUANG BACA\r\nNyalakan MySQL di XAMPP sebelum membuka aplikasi.\r\nMemakai data CI4 yang sudah terpasang.\r\nSETUP_OK {\"url\":\"http:\\/\\/localhost:8081\\/\",\"port\":8081,\"database\":\"perpustakaan_ci4_auto_20261019_195712_b752\"}\r\n",
+    "err": ""
+  }
+}

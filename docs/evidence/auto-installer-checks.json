@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "name": "Windows BAT detects intl and reopens existing setup",
+      "status": "PASSED"
+    },
+    {
+      "name": "Existing destination edit preserved on repeat launch",
+      "status": "PASSED"
+    },
+    {
+      "name": "Source user data unchanged",
+      "status": "PASSED"
+    },
+    {
+      "name": "Foreign key preserved by database cloning",
+      "status": "PASSED"
+    },
+    {
+      "name": "Private PDF copied intact",
+      "status": "PASSED"
+    }
+  ],
+  "repeat": {
+    "code": 0,
+    "out": "RUANG BACA\r\nNyalakan MySQL di XAMPP sebelum membuka aplikasi.\r\nMemakai data CI4 yang sudah terpasang.\r\nSETUP_OK {\"url\":\"http:\\/\\/localhost:8080\\/\",\"port\":8080,\"database\":\"perpustakaan_ci4_auto\"}\r\n",
+    "err": ""
+  }
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "args": [
+      "validate",
+      "--strict"
+    ],
+    "code": 0,
+    "out": "./composer.json is valid\r\n",
+    "err": ""
+  },
+  {
+    "args": [
+      "check-platform-reqs"
+    ],
+    "code": 0,
+    "out": "ext-ctype     8.2.12     success \r\next-dom       20031129   success \r\next-filter    8.2.12     success \r\next-intl      8.2.12     success \r\next-json      8.2.12     success \r\next-libxml    8.2.12     success \r\next-mbstring  8.2.12     success \r\next-phar      8.2.12     success \r\next-tokenizer 8.2.12     success \r\next-xmlwriter 8.2.12     success \r\nphp           8.2.12     success \r\n",
+    "err": "Checking platform requirements for packages in the vendor dir\r\n"
+  }
+]

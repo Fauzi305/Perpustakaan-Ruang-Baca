@@ -1,0 +1,12 @@
+# Adjust paths and ensure Apache already listens on this port.
+<VirtualHost *:8012>
+    ServerName ruang-baca.test
+    DocumentRoot "C:/xampp/htdocs/ruang-baca/public"
+    <Directory "C:/xampp/htdocs/ruang-baca/public">
+        Options FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
+# Windows hosts: 127.0.0.1 ruang-baca.test
+# .env: app.baseURL = 'http://ruang-baca.test:8012/'

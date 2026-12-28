@@ -1,0 +1,13 @@
+{
+  "checks": [
+    {
+      "name": "Automatic startup on free port renders catalogue",
+      "status": "PASSED",
+      "port": "8081"
+    },
+    {
+      "name": "Existing password hash still logs in after automatic migration",
+      "status": "PASSED"
+    }
+  ]
+}

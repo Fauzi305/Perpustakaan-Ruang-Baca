@@ -1,0 +1,307 @@
+{
+  "at": "2026-10-19T17:11:46.988Z",
+  "base": "http://127.0.0.1:8088/",
+  "database": "ruang_baca_test",
+  "results": [
+    {
+      "name": "Guest catalogue and protected admin redirect",
+      "status": "PASSED",
+      "ms": 270
+    },
+    {
+      "name": "CSRF missing rejected",
+      "status": "PASSED",
+      "ms": 102
+    },
+    {
+      "name": "Invalid registration preserves values without account creation",
+      "status": "PASSED",
+      "ms": 240
+    },
+    {
+      "name": "Registration ignores submitted administrator role",
+      "status": "PASSED",
+      "ms": 322
+    },
+    {
+      "name": "Duplicate registration handled",
+      "status": "PASSED",
+      "ms": 219
+    },
+    {
+      "name": "Invalid login rejected",
+      "status": "PASSED",
+      "ms": 297
+    },
+    {
+      "name": "Member login and session ID rotation",
+      "status": "PASSED",
+      "ms": 516
+    },
+    {
+      "name": "Admin login compatible with existing bcrypt hash",
+      "status": "PASSED",
+      "ms": 799
+    },
+    {
+      "name": "Member cannot visit admin page or forge admin action",
+      "status": "PASSED",
+      "ms": 362
+    },
+    {
+      "name": "Admin page dashboard",
+      "status": "PASSED",
+      "ms": 116
+    },
+    {
+      "name": "Admin page buku",
+      "status": "PASSED",
+      "ms": 109
+    },
+    {
+      "name": "Admin page kategori",
+      "status": "PASSED",
+      "ms": 108
+    },
+    {
+      "name": "Admin page eksemplar",
+      "status": "PASSED",
+      "ms": 172
+    },
+    {
+      "name": "Admin page anggota",
+      "status": "PASSED",
+      "ms": 149
+    },
+    {
+      "name": "Admin page peminjaman",
+      "status": "PASSED",
+      "ms": 132
+    },
+    {
+      "name": "Admin page digital",
+      "status": "PASSED",
+      "ms": 99
+    },
+    {
+      "name": "Admin page moderasi",
+      "status": "PASSED",
+      "ms": 136
+    },
+    {
+      "name": "Admin page profil",
+      "status": "PASSED",
+      "ms": 122
+    },
+    {
+      "name": "Member page katalog",
+      "status": "PASSED",
+      "ms": 97
+    },
+    {
+      "name": "Member page rak",
+      "status": "PASSED",
+      "ms": 105
+    },
+    {
+      "name": "Member page peminjaman",
+      "status": "PASSED",
+      "ms": 86
+    },
+    {
+      "name": "Member page profil",
+      "status": "PASSED",
+      "ms": 91
+    },
+    {
+      "name": "Member page detail&buku=3",
+      "status": "PASSED",
+      "ms": 89
+    },
+    {
+      "name": "Member page komunitas&buku=3",
+      "status": "PASSED",
+      "ms": 88
+    },
+    {
+      "name": "Search and category filter",
+      "status": "PASSED",
+      "ms": 94
+    },
+    {
+      "name": "Invalid page and invalid book return 404",
+      "status": "PASSED",
+      "ms": 158
+    },
+    {
+      "name": "Create and update category",
+      "status": "PASSED",
+      "ms": 393
+    },
+    {
+      "name": "Create and update book with preserved cover",
+      "status": "PASSED",
+      "ms": 367
+    },
+    {
+      "name": "Create copy",
+      "status": "PASSED",
+      "ms": 161
+    },
+    {
+      "name": "Loan request and duplicate request prevented",
+      "status": "PASSED",
+      "ms": 357
+    },
+    {
+      "name": "Admin approval creates seven-day loan",
+      "status": "PASSED",
+      "ms": 249
+    },
+    {
+      "name": "Duplicate approval cannot create second active loan",
+      "status": "PASSED",
+      "ms": 276
+    },
+    {
+      "name": "Direct loan cannot duplicate same title",
+      "status": "PASSED",
+      "ms": 337
+    },
+    {
+      "name": "PDF upload validates MIME and stores outside public",
+      "status": "PASSED",
+      "ms": 253
+    },
+    {
+      "name": "Unauthorized PDF and reader state rejected",
+      "status": "PASSED",
+      "ms": 248
+    },
+    {
+      "name": "Authorized PDF full, HEAD, ranges and invalid ranges",
+      "status": "PASSED",
+      "ms": 459
+    },
+    {
+      "name": "Reader page includes original 3D integration",
+      "status": "PASSED",
+      "ms": 120
+    },
+    {
+      "name": "Reader progress and bookmarks persist",
+      "status": "PASSED",
+      "ms": 440
+    },
+    {
+      "name": "Reader invalid CSRF and page rejected",
+      "status": "PASSED",
+      "ms": 210
+    },
+    {
+      "name": "Expired loan immediately revokes PDF and API access",
+      "status": "PASSED",
+      "ms": 346
+    },
+    {
+      "name": "Join group and create discussion",
+      "status": "PASSED",
+      "ms": 424
+    },
+    {
+      "name": "Reply and edit owned discussion/reply",
+      "status": "PASSED",
+      "ms": 443
+    },
+    {
+      "name": "Review create/update and rating validation",
+      "status": "PASSED",
+      "ms": 498
+    },
+    {
+      "name": "Cross-user content ownership prevents modification",
+      "status": "PASSED",
+      "ms": 791
+    },
+    {
+      "name": "Report, moderate, resolve and restore",
+      "status": "PASSED",
+      "ms": 858
+    },
+    {
+      "name": "Return revokes access without deleting history",
+      "status": "PASSED",
+      "ms": 288
+    },
+    {
+      "name": "Cancel request, reject request and direct borrow",
+      "status": "PASSED",
+      "ms": 1047
+    },
+    {
+      "name": "Password requires old password and preserves new hash",
+      "status": "PASSED",
+      "ms": 529
+    },
+    {
+      "name": "Inactive membership ends authenticated access",
+      "status": "PASSED",
+      "ms": 215
+    },
+    {
+      "name": "Logout rejects GET and destroys authenticated session",
+      "status": "PASSED",
+      "ms": 477
+    },
+    {
+      "name": "Private storage and configuration unavailable under public root",
+      "status": "PASSED",
+      "ms": 448
+    },
+    {
+      "name": "Delete unused records and preserve referenced history",
+      "status": "PASSED",
+      "ms": 557
+    },
+    {
+      "name": "Maximum three active loans plus pending requests enforced",
+      "status": "PASSED",
+      "ms": 818
+    },
+    {
+      "name": "Cross-user request cancellation rejected",
+      "status": "PASSED",
+      "ms": 797
+    },
+    {
+      "name": "Copy with loan history cannot change its associated title",
+      "status": "PASSED",
+      "ms": 230
+    },
+    {
+      "name": "Admin member create and update",
+      "status": "PASSED",
+      "ms": 405
+    },
+    {
+      "name": "Invalid PDF upload cannot replace existing document",
+      "status": "PASSED",
+      "ms": 335
+    },
+    {
+      "name": "PDF suffix ranges, malformed ranges, and HEAD byte length",
+      "status": "PASSED",
+      "ms": 462
+    },
+    {
+      "name": "Review removal, reply and thread soft deletion, group leave",
+      "status": "PASSED",
+      "ms": 675
+    },
+    {
+      "name": "Clean page URLs keep assets and in-page anchors rooted correctly",
+      "status": "PASSED",
+      "ms": 107
+    }
+  ]
+}

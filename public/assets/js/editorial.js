@@ -1,0 +1,3 @@
+(()=>{'use strict';const menu=document.querySelector('.rb-mobile-toggle'),panel=document.querySelector('.rb-mobile-nav');if(menu&&panel){menu.addEventListener('click',()=>{let open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',open?'true':'false');panel.hidden=!open;});}
+if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');obs.unobserve(e.target);}})},{threshold:.08});document.querySelectorAll('.archive-item,.rb-section-head,.review-entry,.thread').forEach(el=>{el.classList.add('reveal-ready');obs.observe(el);});}
+})();

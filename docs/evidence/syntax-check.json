@@ -1,0 +1,433 @@
+{
+  "count": 107,
+  "results": [
+    {
+      "file": "app/Common.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/ActionMap.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/App.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Autoload.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Boot/development.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Boot/production.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Boot/testing.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Cache.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Constants.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/ContentSecurityPolicy.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Cookie.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Cors.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/CURLRequest.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Database.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/DocTypes.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Email.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Encryption.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Events.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Exceptions.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Feature.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Filters.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/ForeignCharacters.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Format.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Generators.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Honeypot.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Hostnames.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Images.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Kint.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Logger.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Migrations.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Mimes.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Modules.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Optimize.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Pager.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Paths.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Publisher.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Routes.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Routing.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Security.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Services.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Session.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Toolbar.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/UserAgents.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/Validation.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/View.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Config/WorkerMode.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Controllers/Actions.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Controllers/BaseController.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Controllers/Home.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Controllers/Pages.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Controllers/Reader.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Database/Migrations/2026-10-19-000001_LibrarySchema.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Database/Seeds/DemoSeeder.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Exceptions/ConstraintViolation.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Exceptions/RedirectFlow.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Filters/AccessFilter.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Filters/ResponseSecurity.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Helpers/community_helper.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Helpers/ruang_helper.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Language/en/Validation.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Libraries/ByteRange.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Libraries/QueryResult.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Models/LibraryRepository.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Models/UserModel.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Services/Authentication.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Services/AuthService.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Services/CatalogService.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Services/CommunityService.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Services/DocumentService.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Services/LoanService.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Services/ReadingEntitlement.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/book-detail.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/book-reader.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/community.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/errors/cli/error_404.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/errors/cli/error_exception.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/errors/cli/production.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/errors/html/error_400.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/errors/html/error_404.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/errors/html/error_exception.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/errors/html/production.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/footer.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/gallery.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/header.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/loan-table.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/manage.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/member-dashboard.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/member-shelf.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/moderation.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/baca.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/daftar.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/dashboard.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/detail.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/digital.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/katalog.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/komunitas.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/login.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/manage.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/moderasi.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/peminjaman.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/profil.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/pages/rak.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/register.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/sidebar-admin.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/sidebar-anggota.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "app/Views/welcome_message.php",
+      "status": "PASSED"
+    },
+    {
+      "file": "public/index.php",
+      "status": "PASSED"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+/* Scroll-driven layer: keep existing brand and layout. */
+@media (prefers-reduced-motion: no-preference) {
+  html.scroll-driven-ready body::after {
+    content:""; position:fixed; z-index:1000; top:0; left:0; width:var(--scroll-progress,0%);
+    height:3px; pointer-events:none; background:linear-gradient(90deg,#879b6e,#355f46);
+    box-shadow:0 1px 9px #3b664657;
+  }
+  html.scroll-driven-ready .hero-copy {
+    transform:translate3d(0,var(--scroll-y,0px),0);
+    opacity:var(--scroll-opacity,1);
+    will-change:transform;
+  }
+  html.scroll-driven-ready .hero-art {
+    transform:translate3d(0,var(--scroll-y,0px),0)
+      rotateX(calc(var(--rx,0deg) + var(--scroll-rx,0deg)))
+      rotateY(calc(var(--ry,0deg) + var(--scroll-ry,0deg)))
+      scale(var(--scroll-scale,1));
+    transition:filter .3s ease;
+    animation:none;
+  }
+  /* Preserve cursor tilt while adding continuous scroll depth. */
+  html.scroll-driven-ready .book-card,
+  html.scroll-driven-ready .book-card.reveal,
+  html.scroll-driven-ready .book-card.reveal.is-visible {
+    transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))
+      translateY(calc(var(--lift,0px) + var(--scroll-card-y,0px)));
+    opacity:var(--scroll-card-opacity,1);
+    transition:transform .25s ease-out, border-color .3s ease, box-shadow .4s ease, opacity .22s ease;
+  }
+  html.scroll-driven-ready .section-heading.is-visible {
+    transform:translateY(var(--scroll-heading-y,0px));
+  }
+}
+@media (max-width:760px) and (prefers-reduced-motion: no-preference) {
+  html.scroll-driven-ready .hero-art {transform:translate3d(0,var(--scroll-y,0px),0) scale(var(--scroll-scale,1));}
+  html.scroll-driven-ready .book-card {transition-duration:.2s;}
+}
+@media (prefers-reduced-motion:reduce) {
+  html.scroll-driven-ready .hero-art,html.scroll-driven-ready .hero-copy,
+  html.scroll-driven-ready .book-card {transform:none!important;opacity:1!important}
+}

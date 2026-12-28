@@ -1,0 +1,6 @@
+/* Katalog — peminjaman mandiri */
+.borrow-action{margin-top:18px;padding-top:14px;border-top:1px solid rgba(50,74,57,.12)}
+.borrow-action form{margin:0}.borrow-button{width:100%;justify-content:center;text-align:center}
+.book-card .borrow-action button{cursor:pointer}.borrow-action button:disabled{opacity:.55;cursor:not-allowed}
+.table-wrap td form{display:inline-block;margin:3px 4px 3px 0}
+@media(max-width:720px){.borrow-action{margin-top:12px}}

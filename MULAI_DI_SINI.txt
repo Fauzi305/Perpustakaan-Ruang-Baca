@@ -1,0 +1,22 @@
+RUANG BACA - PEMASANGAN OTOMATIS
+
+1. Ekstrak paket ke folder BARU. Jangan gabungkan ke folder lama.
+2. Nyalakan MySQL di XAMPP.
+3. Klik dua kali BUKA_RUANG_BACA.bat.
+
+Setup menyalin database perpustakaan ke database CI4 baru, menyalin PDF,
+membuat konfigurasi, lalu membuka browser. Akun login tetap sama.
+Folder lama dan database sumber tidak ditimpa. Tidak perlu import SQL,
+Composer, mengedit php.ini, mengedit .env, atau mengetik perintah terminal.
+
+Setelah pemasangan pertama, cukup klik BUKA_RUANG_BACA.bat lagi.
+Data CI4 milikmu akan digunakan kembali. Data lama tidak disalin ulang.
+Biarkan jendela launcher terbuka selama website digunakan.
+
+Installer mencari XAMPP di C:\xampp, proyek lama di
+C:\xampp\htdocs\perpustakaan, dan membaca konfigurasi database PHP lama
+berbentuk nilai string biasa. MySQL harus sudah menyala.
+Jika lokasi atau konfigurasi berbeda, pesan kesalahan akan ditampilkan.
+Cadangan database lokal tersimpan privat di writable\setup.
+
+Semua laporan dan panduan teknis tetap ada di paket.

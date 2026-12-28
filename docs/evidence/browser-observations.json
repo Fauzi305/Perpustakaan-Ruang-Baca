@@ -1,0 +1,9 @@
+{
+  "desktopWidthCssPixels": 1265,
+  "galleryWebGL": "ready observed",
+  "bookDetail": "original and migrated screenshots visually inspected",
+  "reader": "six-page fixture rendered spread 3-4; next-spread reached 5",
+  "mobileViewport": "BLOCKED: requested 390 width but measured 1265 after reload",
+  "zoomTOCFullscreen": "NOT TESTED in browser",
+  "pixelDiff": "NOT TESTED"
+}

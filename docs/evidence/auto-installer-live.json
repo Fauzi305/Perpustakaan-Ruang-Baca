@@ -1,0 +1,6 @@
+{
+  "name": "Windows BAT launches a reachable CI4 application",
+  "status": "PASSED",
+  "httpStatus": 200,
+  "url": "http://localhost:8080/"
+}

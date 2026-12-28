@@ -1,0 +1,36 @@
+[
+  {
+    "command": [
+      "migrate"
+    ],
+    "code": 0,
+    "out": "\r\nCodeIgniter v4.7.5 Command Line Tool - Server Time: 2026-10-20 00:08:34 UTC+07:00\r\n\r\nRunning all new migrations...\r\n\tRunning: (App) 2026-10-19-000001_App\\Database\\Migrations\\LibrarySchema\r\nMigrations complete.\r\n",
+    "err": ""
+  },
+  {
+    "command": [
+      "db:seed",
+      "DemoSeeder"
+    ],
+    "code": 0,
+    "out": "\r\nCodeIgniter v4.7.5 Command Line Tool - Server Time: 2026-10-20 00:08:35 UTC+07:00\r\n\r\nSeeded: App\\Database\\Seeds\\DemoSeeder\r\n",
+    "err": ""
+  },
+  {
+    "command": [
+      "migrate"
+    ],
+    "code": 0,
+    "out": "\r\nCodeIgniter v4.7.5 Command Line Tool - Server Time: 2026-10-20 00:08:35 UTC+07:00\r\n\r\nRunning all new migrations...\r\nMigrations complete.\r\n",
+    "err": ""
+  },
+  {
+    "command": [
+      "db:seed",
+      "DemoSeeder"
+    ],
+    "code": 0,
+    "out": "\r\nCodeIgniter v4.7.5 Command Line Tool - Server Time: 2026-10-20 00:08:35 UTC+07:00\r\n\r\n[RuntimeException]\r\nDemoSeeder requires an empty database. Existing records were preserved.\r\nat APPPATH\\Database\\Seeds\\DemoSeeder.php:5\r\n\r\nBacktrace:\r\n  1    SYSTEMPATH\\Database\\Seeder.php:155\r\n       App\\Database\\Seeds\\DemoSeeder()->run()\r\n\r\n  2    SYSTEMPATH\\Commands\\Database\\Seed.php:79\r\n       CodeIgniter\\Database\\Seeder()->call('App\\\\Database\\\\Seeds\\\\DemoSeeder')\r\n\r\n  3    SYSTEMPATH\\CLI\\Commands.php:72\r\n       CodeIgniter\\Commands\\Database\\Seed()->run([])\r\n\r\n  4    SYSTEMPATH\\CLI\\Console.php:47\r\n       CodeIgniter\\CLI\\Commands()->run('db:seed', [...])\r\n\r\n  5    SYSTEMPATH\\Boot.php:444\r\n       CodeIgniter\\CLI\\Console()->run()\r\n\r\n  6    SYSTEMPATH\\Boot.php:166\r\n       CodeIgniter\\Boot::runCommand(Object(CodeIgniter\\CLI\\Console))\r\n\r\n  7    ROOTPATH\\spark:87\r\n       CodeIgniter\\Boot::bootSpark(Object(Config\\Paths))\r\n\r\n",
+    "err": ""
+  }
+]

@@ -1,0 +1,634 @@
+
+/* ==============================================
+   RUANG BACA — CINEMATIC 3D READER V2
+   ============================================== */
+
+#rb-reader,
+#rb-reader * {
+  box-sizing: border-box;
+}
+
+#rb-reader {
+  --rb-bg: #080807;
+  --rb-foreground: #f2eee5;
+  --rb-muted: #a49c8f;
+  --rb-gold: #d2c3a6;
+  --rb-border: rgba(255, 255, 255, 0.13);
+
+  position: relative;
+  width: 100%;
+  min-height: 760px;
+  color: var(--rb-foreground);
+  background: var(--rb-bg);
+  font-family: Inter, Arial, sans-serif;
+}
+
+#rb-reader button,
+#rb-reader input {
+  font-family: inherit;
+}
+
+#rb-reader button {
+  cursor: pointer;
+}
+
+.rb3-shell {
+  position: relative;
+  width: 100%;
+  min-height: 760px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse 52% 42% at 50% 47%,
+      rgba(100, 83, 62, 0.17) 0%,
+      rgba(30, 27, 23, 0.07) 52%,
+      transparent 80%
+    ),
+    #080807;
+}
+
+/* ==============================================
+   EDITORIAL HEADER
+   ============================================== */
+
+.rb3-header {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+
+  padding: 34px 42px 0;
+}
+
+.rb3-heading {
+  min-width: 0;
+}
+
+.rb3-kicker {
+  display: block;
+  margin-bottom: 13px;
+
+  color: var(--rb-gold);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.rb3-title {
+  margin: 0;
+  max-width: 680px;
+
+  color: #f5f1e9;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(27px, 3.2vw, 43px);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.rb3-author {
+  margin: 12px 0 0;
+  color: var(--rb-muted);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.rb3-exit {
+  flex: 0 0 auto;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 12px 18px;
+  border: 1px solid var(--rb-border);
+  border-radius: 999px;
+
+  color: #e8e1d4;
+  background: rgba(255, 255, 255, 0.025);
+
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.rb3-exit:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.075);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.rb3-exit span {
+  font-size: 14px;
+}
+
+/* ==============================================
+   CINEMATIC BOOK STAGE
+   ============================================== */
+
+.rb3-stage {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  height: clamp(460px, 50vw, 650px);
+  min-height: 460px;
+  max-height: 650px;
+
+  margin: 0 auto;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse 40% 35% at 50% 51%,
+      rgba(170, 144, 107, 0.07),
+      transparent 100%
+    );
+}
+
+.rb3-scene {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.rb3-scene canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+.rb3-loading {
+  position: absolute;
+  z-index: 5;
+  top: 50%;
+  left: 50%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 17px;
+
+  transform: translate(-50%, -50%);
+
+  color: #d8cdbb;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.rb3-loading[hidden] {
+  display: none !important;
+}
+
+.rb3-loading-mark {
+  color: #d8c7a5;
+  font-size: 27px;
+  animation: rb3-spin 4s linear infinite;
+}
+
+@keyframes rb3-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rb3-stage-caption {
+  position: absolute;
+  z-index: 2;
+  left: 36px;
+  right: 36px;
+  bottom: 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  color: rgba(212, 201, 181, 0.45);
+  font-size: 9px;
+  letter-spacing: 0.17em;
+  pointer-events: none;
+}
+
+/* ==============================================
+   READING TOOLBAR
+   ============================================== */
+
+.rb3-controls {
+  position: relative;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 5px;
+
+  width: max-content;
+  max-width: calc(100% - 28px);
+
+  margin: 7px auto 0;
+  padding: 9px 12px;
+
+  border: 1px solid var(--rb-border);
+  border-radius: 14px;
+
+  background: rgba(27, 26, 23, 0.97);
+
+  box-shadow:
+    0 15px 45px rgba(0, 0, 0, 0.35),
+    inset 0 1px rgba(255, 255, 255, 0.04);
+}
+
+.rb3-controls button,
+.rb3-sidebar button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 auto;
+  min-width: 35px;
+  height: 36px;
+
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+
+  color: #ede7dc;
+  background: transparent;
+
+  font-size: 14px;
+  line-height: 1;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.rb3-controls button:hover,
+.rb3-sidebar button:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.rb3-controls button:focus-visible,
+.rb3-sidebar button:focus-visible,
+.rb3-page:focus-visible,
+.rb3-range:focus-visible {
+  outline: 2px solid var(--rb-gold);
+  outline-offset: 3px;
+}
+
+.rb3-controls button[data-action="prev"],
+.rb3-controls button[data-action="next"] {
+  font-size: 19px;
+}
+
+.rb3-counter {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex: 0 0 auto;
+
+  padding: 0 8px;
+
+  color: #b8b0a2;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.rb3-page {
+  width: 43px;
+  height: 33px;
+
+  padding: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+
+  color: #fff;
+  background: #131210;
+
+  font-size: 12px;
+  text-align: center;
+  appearance: textfield;
+}
+
+.rb3-page::-webkit-inner-spin-button,
+.rb3-page::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+.rb3-counter-total {
+  font-weight: 400;
+  color: #aaa293;
+}
+
+.rb3-counter-total b {
+  font-weight: 500;
+}
+
+.rb3-separator {
+  flex: 0 0 auto;
+  width: 1px;
+  height: 23px;
+  margin: 0 6px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.rb3-range {
+  flex: 0 1 150px;
+  width: 150px;
+  min-width: 65px;
+  height: 4px;
+  margin: 0 10px;
+
+  accent-color: var(--rb-gold);
+  cursor: pointer;
+}
+
+.rb3-controls .rb3-zoom-label {
+  min-width: 54px;
+  color: #c9c0af;
+  font-size: 11px;
+}
+
+.rb3-status {
+  margin: 17px 20px 32px;
+  color: #999183;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-align: center;
+}
+
+/* ==============================================
+   NAVIGATION SIDEBAR
+   ============================================== */
+
+.rb3-sidebar {
+  position: absolute;
+  z-index: 20;
+  top: 0;
+  right: 0;
+  bottom: 0;
+
+  width: min(390px, 100%);
+  padding: 29px 26px;
+  overflow-y: auto;
+
+  border-left: 1px solid var(--rb-border);
+
+  background: rgba(16, 15, 13, 0.985);
+
+  box-shadow:
+    -18px 0 70px rgba(0, 0, 0, 0.55);
+}
+
+.rb3-sidebar[hidden] {
+  display: none !important;
+}
+
+.rb3-sidebar-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+
+  margin-bottom: 35px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--rb-border);
+}
+
+.rb3-sidebar-head h2 {
+  margin: 0;
+  color: #f3ece0;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-weight: 400;
+}
+
+.rb3-sidebar-head .rb3-kicker {
+  font-size: 9px;
+}
+
+.rb3-sidebar h3 {
+  margin: 27px 0 13px;
+  color: #b5a78d;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+}
+
+.rb3-outline,
+.rb3-bookmarks {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  color: #b6ad9e;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.rb3-outline button,
+.rb3-bookmarks button {
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 39px;
+  height: auto;
+
+  padding: 10px 12px;
+
+  color: #d0c7b8;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* ==============================================
+   ERRORS / FULLSCREEN
+   ============================================== */
+
+.rb3-error {
+  margin: 30px;
+  padding: 20px;
+
+  border: 1px solid rgba(220, 92, 92, 0.35);
+  border-radius: 12px;
+
+  color: #f4b4ad;
+  background: #251616;
+  font-size: 14px;
+}
+
+.rb3-stage:fullscreen {
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  max-height: none;
+  background: #080807;
+}
+
+/* ==============================================
+   RESPONSIVE
+   ============================================== */
+
+@media (max-width: 1000px) {
+  .rb3-header {
+    padding: 27px 25px 0;
+  }
+
+  .rb3-stage {
+    height: 560px;
+  }
+
+  .rb3-controls {
+    flex-wrap: wrap;
+    width: min(600px, calc(100% - 28px));
+    gap: 4px;
+  }
+
+  .rb3-range {
+    flex: 1 1 120px;
+  }
+}
+
+@media (max-width: 650px) {
+  #rb-reader,
+  .rb3-shell {
+    min-height: 610px;
+  }
+
+  .rb3-header {
+    padding: 22px 17px 0;
+    gap: 12px;
+  }
+
+  .rb3-kicker {
+    font-size: 8px;
+  }
+
+  .rb3-title {
+    font-size: 26px;
+  }
+
+  .rb3-author {
+    font-size: 11px;
+  }
+
+  .rb3-exit {
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+
+  .rb3-stage {
+    height: 420px;
+    min-height: 420px;
+  }
+
+  .rb3-stage-caption {
+    left: 15px;
+    right: 15px;
+    bottom: 12px;
+    font-size: 7px;
+  }
+
+  .rb3-stage-caption span:last-child {
+    display: none;
+  }
+
+  .rb3-controls {
+    justify-content: center;
+    width: calc(100% - 20px);
+    max-width: none;
+    padding: 8px;
+  }
+
+  .rb3-controls button {
+    min-width: 31px;
+    height: 33px;
+    padding: 5px 8px;
+  }
+
+  .rb3-counter {
+    padding: 0 4px;
+  }
+
+  .rb3-range {
+    order: 10;
+    flex: 0 0 90%;
+    width: 90%;
+    margin: 8px 0 5px;
+  }
+
+  .rb3-separator {
+    margin: 0 2px;
+  }
+
+  .rb3-status {
+    margin: 14px 15px 25px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .rb3-header {
+    flex-wrap: wrap;
+  }
+
+  .rb3-exit {
+    align-self: flex-start;
+  }
+
+  .rb3-controls {
+    gap: 2px;
+  }
+
+  .rb3-controls .rb3-zoom-label {
+    min-width: 45px;
+  }
+
+  .rb3-separator {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb3-loading-mark {
+    animation: none;
+  }
+
+  .rb3-controls button,
+  .rb3-sidebar button,
+  .rb3-exit {
+    transition: none;
+  }
+}
+
+.rb-flat-reader{max-width:1100px;margin:auto;padding:20px;color:#eee8dc;background:#111}
+.rb-flat-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.rb-flat-controls button,.rb-flat-controls a{padding:10px 16px;border:1px solid #665a43;background:#201e19;color:#eee8dc}
+.rb-flat-controls input{max-width:90px}
+.rb-flat-canvas{max-height:75vh;overflow:auto;text-align:center;margin-top:20px}
+.rb-flat-canvas canvas{max-width:100%;height:auto;background:white}

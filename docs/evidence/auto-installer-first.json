@@ -1,0 +1,5 @@
+{
+  "code": 0,
+  "out": "RUANG BACA\r\nNyalakan MySQL di XAMPP sebelum membuka aplikasi.\r\nMenyalin database lama. Data asli tidak diubah...\r\nPenyalinan data, PDF, dan konfigurasi selesai.\r\nSETUP_OK {\"url\":\"http:\\/\\/localhost:8080\\/\",\"port\":8080,\"database\":\"perpustakaan_ci4_auto\"}\r\n",
+  "err": ""
+}

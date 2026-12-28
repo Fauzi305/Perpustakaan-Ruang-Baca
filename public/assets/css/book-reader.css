@@ -1,0 +1,562 @@
+
+/* ==========================================
+   RUANG BACA — BOOK READER CSS v2
+   ========================================== */
+
+.page-baca .rb-main {
+    max-width: none !important;
+    padding: 0 !important;
+}
+
+.page-baca .rb-page-kicker,
+.page-baca .page-heading,
+.page-baca .rb-footer {
+    display: none !important;
+}
+
+/* BASE */
+
+.rb-reader,
+.rb-reader * {
+    box-sizing: border-box;
+}
+
+.rb-reader {
+    --paper: #eee8dc;
+    --reader-zoom: 1;
+
+    position: relative;
+    isolation: isolate;
+    min-height: calc(100svh - 70px);
+    padding: 24px clamp(14px, 3vw, 48px) 28px;
+
+    background: #0a0a0a;
+    color: #f4f0e9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.rb-reader [hidden] {
+    display: none !important;
+}
+
+.rb-reader button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.rb-reader button:focus-visible,
+.rb-reader input:focus-visible,
+.rb-reader a:focus-visible {
+    outline: 2px solid #d9b58d;
+    outline-offset: 3px;
+}
+
+.rb-visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* HEADER */
+
+.rb-reader-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+
+    max-width: 1500px;
+    margin: 0 auto;
+    padding-bottom: 18px;
+}
+
+.rb-reader-kicker {
+    font-size: 9px;
+    color: #b49b7e;
+    letter-spacing: .19em;
+}
+
+.rb-reader-heading h1 {
+    margin: 7px 0 4px;
+    font: 400 clamp(21px, 2.5vw, 37px)/1.13 Georgia, serif;
+    letter-spacing: -.035em;
+}
+
+.rb-reader-heading p {
+    margin: 0;
+    font-size: 11px;
+    color: #a49e95;
+}
+
+.rb-reader-exit {
+    flex-shrink: 0;
+    padding: 9px 17px;
+
+    border: 1px solid #4b433a;
+    border-radius: 100px;
+
+    color: #e9dfd3;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+/* BOOK STAGE */
+
+.rb-reader-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 1500px;
+    height: clamp(360px, 68svh, 780px);
+    margin: 0 auto;
+
+    overflow: auto;
+    overscroll-behavior: contain;
+
+    border: 1px solid #1e1c1a;
+
+    background: radial-gradient(
+        ellipse at 50% 58%,
+        #191715 0%,
+        #0a0a0a 66%
+    );
+
+    scrollbar-color: #51473b transparent;
+}
+
+/* BOOK WRAPPER */
+
+.rb-reader-zoom {
+    --reader-zoom: 1;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 auto;
+
+    width: calc(100% * var(--reader-zoom));
+    min-height: calc(100% * var(--reader-zoom));
+
+    padding: 18px;
+    transition: width .18s ease;
+}
+
+/* ZOOM FIX — SCALE BOOK CONTENT */
+
+.rb-reader-zoom {
+    width: 100%;
+    min-height: 100%;
+    padding: 18px;
+    transition: none;
+}
+
+.rb-reader-book {
+    flex-shrink: 0;
+    transform-origin: center center;
+}
+
+.rb-reader-stage {
+    overflow: auto;
+    scrollbar-gutter: stable;
+}
+
+.rb-reader-page-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/*
+ * StPageFlip requires a measurable parent.
+ * Do not use height:100% here.
+ */
+
+.rb-reader-book {
+    position: relative;
+    flex-shrink: 0;
+
+    width: min(100%, 1100px);
+    height: min(65vh, 720px);
+
+    margin: auto;
+}
+
+/* STPAGEFLIP */
+
+.rb-reader-book .stf__parent {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.rb-reader-book .stf__wrapper {
+    overflow: visible;
+}
+
+.rb-reader-book .stf__block {
+    transform-style: preserve-3d;
+}
+
+/* PAPER */
+
+.rb-reader-leaf {
+    position: relative;
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+    background: var(--paper);
+
+    border: 1px solid #d6cebe;
+
+    box-shadow:
+        inset 0 0 35px #796c5219,
+        0 1px 2px #0002;
+}
+
+/* CENTER BINDING */
+
+.rb-reader-leaf::after {
+    position: absolute;
+    content: "";
+    z-index: 2;
+    pointer-events: none;
+    inset: 0;
+}
+
+.rb-reader-leaf:nth-child(odd)::after {
+    background: linear-gradient(
+        90deg,
+        transparent 73%,
+        #57473126 100%
+    );
+}
+
+.rb-reader-leaf:nth-child(even)::after {
+    background: linear-gradient(
+        90deg,
+        #57473125,
+        transparent 27%
+    );
+}
+
+/* PDF PAGE IMAGE */
+
+.rb-reader-page-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    background: var(--paper);
+
+    filter: sepia(.045);
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.rb-reader-page-number {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 8px;
+
+    text-align: center;
+    font: 10px Georgia, serif;
+    color: #726b5e;
+
+    pointer-events: none;
+}
+
+/* LOADING */
+
+.rb-reader-loading {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+
+    display: grid;
+    place-items: center;
+
+    font: 13px Georgia, serif;
+    color: #cfc2b1;
+    pointer-events: none;
+}
+
+/* PDF FALLBACK */
+
+.rb-reader-fallback {
+    flex: 0 0 auto;
+    margin: auto;
+    padding: 16px;
+    max-width: none;
+}
+
+.rb-reader-fallback canvas {
+    display: block;
+    max-width: none;
+    margin: auto;
+
+    background: var(--paper);
+    box-shadow: 0 14px 40px #0007;
+}
+
+/* TOOLBAR */
+
+.rb-reader-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+
+    max-width: 1100px;
+    margin: 12px auto 0;
+    padding: 9px 12px;
+
+    border: 1px solid #332d26;
+    border-radius: 12px;
+    background: #171615;
+}
+
+.rb-reader-toolbar button {
+    min-width: 38px;
+    min-height: 35px;
+    padding: 7px 10px;
+
+    border: 0;
+    border-radius: 7px;
+
+    background: transparent;
+    color: #eee9df;
+
+    font-size: 12px;
+    transition: background .2s ease;
+}
+
+.rb-reader-toolbar button:hover {
+    background: #36302a;
+}
+
+.rb-reader-toolbar button:disabled {
+    opacity: .3;
+    cursor: not-allowed;
+}
+
+/* PAGE NUMBER */
+
+.rb-reader-page-field {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    color: #a89f92;
+    font-size: 12px;
+}
+
+.rb-reader-page-field input {
+    width: 51px;
+    padding: 6px 5px;
+
+    border: 1px solid #433b32;
+    border-radius: 5px;
+
+    background: #24211e;
+    color: #fff;
+
+    text-align: center;
+    font: 12px Arial, sans-serif;
+    appearance: textfield;
+}
+
+.rb-reader-page-field input::-webkit-inner-spin-button {
+    appearance: none;
+}
+
+/* PROGRESS SLIDER */
+
+.rb-reader-progress {
+    width: clamp(65px, 14vw, 180px);
+    margin: 0 7px;
+    accent-color: #c3a07d;
+}
+
+.rb-reader-status {
+    margin: 10px auto 0;
+
+    color: #95897b;
+    font-size: 10px;
+    letter-spacing: .03em;
+    text-align: center;
+}
+
+/* SIDEBAR */
+
+.rb-reader-sidebar {
+    position: fixed;
+    top: clamp(76px, 12vh, 110px);
+    right: 24px;
+    bottom: 24px;
+
+    display: flex;
+    flex-direction: column;
+
+    width: min(370px, calc(100vw - 35px));
+    z-index: 100;
+
+    background: #181615;
+    border: 1px solid #53473b;
+    box-shadow: 0 15px 70px #000d;
+}
+
+.rb-reader-sidebar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 16px 21px;
+    border-bottom: 1px solid #443a30;
+}
+
+.rb-reader-sidebar-heading h2 {
+    margin: 0;
+    font: 26px Georgia, serif;
+}
+
+.rb-reader-sidebar-heading button {
+    border: 0;
+    background: transparent;
+    color: #eee;
+    font-size: 24px;
+}
+
+.rb-reader-sidebar-content {
+    overflow: auto;
+    padding: 20px;
+}
+
+.rb-reader-sidebar-content h3 {
+    margin: 12px 0 16px;
+
+    color: #c9a47d;
+    font-size: 10px;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+}
+
+.rb-reader-sidebar-content p {
+    color: #aaa094;
+    font-size: 12px;
+}
+
+.rb-reader-chapter {
+    display: block;
+    width: 100%;
+    padding: 11px 5px;
+
+    border: 0;
+    border-bottom: 1px solid #302b26;
+
+    background: transparent;
+    color: #e0d9cf;
+
+    text-align: left;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.rb-reader-chapter:hover {
+    background: #302820;
+}
+
+/* FULLSCREEN */
+
+.rb-reader:fullscreen {
+    height: 100svh;
+    overflow: auto;
+}
+
+.rb-reader:fullscreen .rb-reader-stage {
+    height: calc(100svh - 180px);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .rb-reader-book {
+        width: min(100%, 850px);
+        height: min(62vh, 650px);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .rb-reader {
+        min-height: calc(100svh - 60px);
+        padding: 14px 10px 20px;
+    }
+
+    .rb-reader-heading {
+        padding: 0 6px 12px;
+    }
+
+    .rb-reader-heading h1 {
+        font-size: 23px;
+    }
+
+    .rb-reader-stage {
+        height: clamp(360px, 69svh, 700px);
+    }
+
+    .rb-reader-zoom {
+        padding: 8px;
+    }
+
+    .rb-reader-book {
+        width: min(100%, 500px);
+        height: min(65vh, 650px);
+    }
+
+    .rb-reader-toolbar {
+        gap: 2px;
+        padding: 7px 5px;
+        border-radius: 8px;
+    }
+
+    .rb-reader-toolbar button {
+        min-width: 32px;
+        min-height: 34px;
+        padding: 6px;
+        font-size: 11px;
+    }
+
+    .rb-reader-progress {
+        order: 1;
+        width: 100%;
+        margin: 7px 13px;
+    }
+
+    .rb-reader-sidebar {
+        top: 70px;
+        right: 8px;
+        bottom: 8px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .rb-reader-zoom,
+    .rb-reader-toolbar button {
+        transition: none;
+    }
+}

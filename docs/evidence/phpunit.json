@@ -1,0 +1,5 @@
+{
+  "code": 0,
+  "out": "PHPUnit 10.5.66 by Sebastian Bergmann and contributors.\r\n\r\nRuntime:       PHP 8.2.12\nConfiguration: C:\\Users\\fajar\\Documents\\Codex\\2026-10-19\\new-chat-2\\ruang-baca\\phpunit.dist.xml\n\r\n.............                                                     13 / 13 (100%)\r\n\r\nTime: 00:00.022, Memory: 10.00 MB\r\n\r\nOK (13 tests, 13 assertions)\r\n",
+  "err": ""
+}

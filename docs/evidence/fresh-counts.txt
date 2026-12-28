@@ -1,0 +1,6 @@
+books
+10
+users
+6
+migrations
+1

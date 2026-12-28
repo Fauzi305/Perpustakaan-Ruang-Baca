@@ -1,0 +1,10 @@
+/* Ruang Baca PDF.js reader */
+.pdfjs-reader{margin-top:18px;border-radius:16px;overflow:hidden;border:1px solid #cbd6ca;background:#27322c}
+.pdfjs-toolbar{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#f5f7f1;flex-wrap:wrap}
+.pdfjs-toolbar .button{cursor:pointer}.pdfjs-toolbar button:disabled{opacity:.45;cursor:not-allowed}
+.pdfjs-toolbar-spacer{flex:1}.pdfjs-toolbar #pdfjs-counter{font-size:14px;font-weight:600;color:#253a2c}
+.pdfjs-toolbar #pdfjs-zoom-label{min-width:46px;text-align:center;color:#253a2c}
+.pdfjs-stage{height:min(78vh,1000px);min-height:460px;overflow:auto;text-align:center;padding:20px;overscroll-behavior:contain}
+.pdfjs-stage canvas{display:block;margin:auto;max-width:none;box-shadow:0 8px 26px #0004;background:white}
+.pdfjs-placeholder{padding:50px 20px;color:#fff;line-height:1.7}
+@media(max-width:650px){.pdfjs-stage{min-height:420px;padding:10px}.pdfjs-toolbar{gap:7px}.pdfjs-toolbar .button{padding:8px 10px;font-size:12px}}

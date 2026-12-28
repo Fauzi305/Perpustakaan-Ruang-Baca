@@ -1,0 +1,1 @@
+<?= view('manage', get_defined_vars(), ['saveData'=>false]) ?>

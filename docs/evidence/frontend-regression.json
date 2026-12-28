@@ -1,0 +1,5 @@
+{
+  "code": 0,
+  "out": "PASS: 2D fallback, restored progress, navigation bounds, save, bookmark, cleanup\nPASS: cache bounded over 200 pages at mobile and desktop widths\nPASS: per-book live preview and demo/cover switching\nPASS: idle rendering stops; duplicate/hidden invalidations do not schedule extra frames\n",
+  "err": ""
+}

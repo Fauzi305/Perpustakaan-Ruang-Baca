@@ -1,0 +1,239 @@
+{
+  "at": "2026-10-19T17:13:20.564Z",
+  "normalization": "Remove base element, mask CSRF values, collapse whitespace. This compares generated HTML, not browser pixels.",
+  "results": [
+    {
+      "role": "guest",
+      "page": "katalog",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 17073,
+      "migratedBytes": 17178
+    },
+    {
+      "role": "guest",
+      "page": "login",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 3001,
+      "migratedBytes": 3078
+    },
+    {
+      "role": "guest",
+      "page": "daftar",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 3401,
+      "migratedBytes": 3451
+    },
+    {
+      "role": "guest",
+      "page": "detail&buku=3",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 7746,
+      "migratedBytes": 7940
+    },
+    {
+      "role": "guest",
+      "page": "komunitas&buku=3",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 3091,
+      "migratedBytes": 3193
+    },
+    {
+      "role": "member",
+      "page": "katalog",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 17353,
+      "migratedBytes": 17426
+    },
+    {
+      "role": "member",
+      "page": "rak",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 3502,
+      "migratedBytes": 3552
+    },
+    {
+      "role": "member",
+      "page": "peminjaman",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 8101,
+      "migratedBytes": 8260
+    },
+    {
+      "role": "member",
+      "page": "profil",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 8123,
+      "migratedBytes": 8244
+    },
+    {
+      "role": "member",
+      "page": "baca&buku=14",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 3409,
+      "migratedBytes": 3445
+    },
+    {
+      "role": "member",
+      "page": "detail&buku=14",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 8934,
+      "migratedBytes": 9069
+    },
+    {
+      "role": "member",
+      "page": "komunitas&buku=14",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 3618,
+      "migratedBytes": 3657
+    },
+    {
+      "role": "admin",
+      "page": "dashboard",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 7551,
+      "migratedBytes": 7584
+    },
+    {
+      "role": "admin",
+      "page": "buku",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 16248,
+      "migratedBytes": 15856
+    },
+    {
+      "role": "admin",
+      "page": "kategori",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 10413,
+      "migratedBytes": 10172
+    },
+    {
+      "role": "admin",
+      "page": "eksemplar",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 26091,
+      "migratedBytes": 25284
+    },
+    {
+      "role": "admin",
+      "page": "anggota",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 8218,
+      "migratedBytes": 8258
+    },
+    {
+      "role": "admin",
+      "page": "peminjaman",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 31692,
+      "migratedBytes": 31751
+    },
+    {
+      "role": "admin",
+      "page": "digital",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 10007,
+      "migratedBytes": 10204
+    },
+    {
+      "role": "admin",
+      "page": "moderasi",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 9178,
+      "migratedBytes": 8847
+    },
+    {
+      "role": "admin",
+      "page": "profil",
+      "originalStatus": 200,
+      "migratedStatus": 200,
+      "status": "PASSED",
+      "originalBytes": 8403,
+      "migratedBytes": 8514
+    }
+  ],
+  "timing": {
+    "original": {
+      "samplesMs": [
+        29.04,
+        31.81,
+        30.29,
+        31.04,
+        9.17,
+        21.88,
+        10.58,
+        10.56,
+        9.25,
+        30.65,
+        30.32,
+        7.18,
+        23.72,
+        7.05,
+        24.77
+      ],
+      "medianMs": 23.72,
+      "p95Ms": 31.81
+    },
+    "migrated": {
+      "samplesMs": [
+        110.17,
+        147.38,
+        130.98,
+        201.51,
+        98.26,
+        173.67,
+        140.67,
+        100.42,
+        122.66,
+        108.28,
+        101.54,
+        125.68,
+        124.23,
+        148.84,
+        101.06
+      ],
+      "medianMs": 124.23,
+      "p95Ms": 201.51
+    }
+  }
+}

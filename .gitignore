@@ -1,0 +1,13 @@
+.env
+.local-setup.json
+/vendor/
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/setup/*
+/writable/rate-limits/*
+.DS_Store
+Thumbs.db
