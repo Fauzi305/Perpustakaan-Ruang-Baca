@@ -19,8 +19,8 @@ $readerAuthor = (string)($loan['penulis'] ?? '');
 $readerStart = max(1, (int)$pageNumber);
 $readerBookId = (int)$bookId;
 
-$readerPdfUrl = 'file_pdf.php?buku=' . $readerBookId;
-$readerApiUrl = 'reader_api.php?buku=' . $readerBookId;
+$readerPdfUrl = 'reader/pdf?buku=' . $readerBookId;
+$readerApiUrl = 'reader/state?buku=' . $readerBookId;
 $readerExitUrl = 'index.php?page=rak';
 ?>
 
