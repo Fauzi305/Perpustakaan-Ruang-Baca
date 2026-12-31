@@ -23,3 +23,22 @@ ini_set('display_errors', '0');
  | release of the framework.
  */
 defined('CI_DEBUG') || define('CI_DEBUG', false);
+
+// Memetakan env vars huruf kapital (EthioDeploy) ke format CodeIgniter 4
+$ciEnvMap = [
+    'APP_BASEURL'               => 'app.baseURL',
+    'DATABASE_DEFAULT_HOSTNAME' => 'database.default.hostname',
+    'DATABASE_DEFAULT_PORT'     => 'database.default.port',
+    'DATABASE_DEFAULT_DATABASE' => 'database.default.database',
+    'DATABASE_DEFAULT_USERNAME' => 'database.default.username',
+    'DATABASE_DEFAULT_PASSWORD' => 'database.default.password',
+    'DATABASE_DEFAULT_DBDRIVER' => 'database.default.DBDriver',
+    'COOKIE_SECURE'             => 'cookie.secure',
+    'SESSION_SAVEPATH'          => 'session.savePath',
+];
+foreach ($ciEnvMap as $src => $dst) {
+    $val = $_ENV[$src] ?? $_SERVER[$src] ?? getenv($src);
+    if ($val !== false && $val !== null && $val !== '') {
+        $_ENV[$dst] = $_SERVER[$dst] = $val;
+    }
+}
