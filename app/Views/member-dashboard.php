@@ -75,7 +75,7 @@ $initial = function_exists('mb_substr')
             <a class="rb-account-book" href="<?= $bookUrl ?>" aria-label="<?= e($book['judul']) ?>, halaman terakhir <?= $pageNum ?>">
               <div class="rb-account-book-cover"><img src="assets/img/sampul/cover-<?= $cover ?>.jpg" loading="lazy" alt="Sampul <?= e($book['judul']) ?>"></div>
               <span class="rb-account-book-title"><?= e($book['judul']) ?></span>
-              <div class="rb-account-progress" data-book-page="<?= $pageNum ?>" <?= $canRead ? 'data-pdf-url="file_pdf.php?buku='.(int)$book['id'].'"' : '' ?>>
+              <div class="rb-account-progress" data-book-page="<?= $pageNum ?>" <?= $canRead ? data-pdf-url="reader/pdf?buku=.(int)$book['id'].'"' : '' ?>>
                 <span class="rb-account-progress-track"><span></span></span>
                 <small><?= $canRead ? 'Hal. '.$pageNum : ($book['punya_pdf'] ? 'Arsip baca' : 'Buku fisik') ?></small>
               </div>
