@@ -19,5 +19,8 @@ $routes->get('logout.php',static fn()=>service('response')->setStatusCode(405)->
 $routes->post('logout.php','Actions::run/logout',['filter'=>'access:login']);
 $routes->match(['GET','HEAD'],'file_pdf.php','Reader::pdf',['filter'=>'access:member']);
 $routes->match(['GET','POST'],'reader_api.php','Reader::state',['filter'=>'access:member']);
+$routes->match(['GET','HEAD'],'reader/pdf','Reader::pdf',['filter'=>'access:member']);
+$routes->match(['GET','POST'],'reader/state','Reader::state',['filter'=>'access:member']);
+
 foreach(['admin'=>['dashboard','buku','kategori','eksemplar','anggota','peminjaman','pengembalian'],'anggota'=>['katalog','peminjaman','profil']]as $role=>$list)foreach($list as $p){$actual=$p==='pengembalian'?'peminjaman':$p;$routes->get($role.'/'.$p.'.php',static fn()=>redirect()->to(base_url('index.php?page='.$actual)),['filter'=>'access:'.($role==='admin'?'admin':'login')]);}
 
