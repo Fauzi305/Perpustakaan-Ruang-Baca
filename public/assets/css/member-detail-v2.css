@@ -112,7 +112,6 @@ body.page-detail .rb-main-wide {padding-bottom:0!important;}
 .rb-book-detail-copy {min-width:0;align-self:center;position:relative;z-index:2;padding:0 0 20px;}
 .rb-book-eyebrow {display:block;color:#e2b589;font-size:10px;letter-spacing:.2em;margin-bottom:18px;font-weight:600;}
 .rb-book-reflect-title {position:relative;font:400 clamp(48px,4.8vw,84px)/.92 Georgia,'Times New Roman',serif;letter-spacing:-.065em;color:#f7f0e9;max-width:780px;overflow-wrap:break-word;margin:0 0 clamp(64px,7.3vw,100px);}
-.rb-book-reflect-title::after {content:attr(data-reflect);position:absolute;left:0;right:0;top:calc(100% + 5px);font:inherit;line-height:inherit;letter-spacing:inherit;color:#d8c3ad;opacity:.25;transform:scaleY(-.65);transform-origin:top;text-shadow:0 2px 5px #fff2;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 75%);mask-image:linear-gradient(to bottom,#000,transparent 75%);}
 .rb-book-detail-meta {display:grid;grid-template-columns:minmax(0,1fr) minmax(155px,.39fr);gap:20px;align-items:start;}
 .rb-book-written-by {color:#eee0d3;font-size:13px;margin:0 0 18px;}
 .rb-book-written-by strong {font-weight:500;color:#f6e4cf;}
